@@ -4,41 +4,147 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Banghash Property | Peshawar</title>
-<meta name="description" content="Banghash Property - Buy, Sell and Rent properties in Peshawar, Pakistan.">
+<meta name="description" content="Banghash Property Peshawar - Buy, Sell and Rent Properties.">
+<title>Banghash Property | Peshawar Pakistan</title>
 
 <style>
+:root {
+  --navy:#10243a;
+  --gold:#d5a84f;
+  --light:#f5f6f8;
+  --white:#fff;
+  --text:#25364a;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f7f5f0;color:#172536;line-height:1.6}
-header{background:#10243a;color:white;padding:20px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:23px;font-weight:bold}
-.logo span{color:#d5a84f}
-nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-.hero{padding:100px 7%;color:white;background:linear-gradient(90deg,#10243aee,#10243a70),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1500&q=80') center/cover}
-.hero h1{font-size:clamp(35px,6vw,60px);max-width:650px;line-height:1.15}
-.hero p{font-size:18px;margin:20px 0;max-width:550px}
-.btn{display:inline-block;background:#d5a84f;color:#10243a;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:bold;margin:5px}
-section{padding:65px 6%}
-.heading{text-align:center;margin-bottom:35px}
-.heading h2{font-size:32px;color:#10243a}
-.services,.properties{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:white;padding:22px;border-radius:12px;box-shadow:0 5px 20px #0000000c}
-.card h3{color:#10243a;margin:12px 0}
-.card img{width:100%;height:190px;object-fit:cover;border-radius:8px}
-.properties-section{background:white}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
-.about img{width:100%;border-radius:12px}
-.contact{background:#10243a;color:white;text-align:center}
-.contact h2{color:white}
-.contact p{margin:12px}
-footer{background:#091827;color:white;text-align:center;padding:22px}
-.whatsapp{position:fixed;bottom:18px;right:18px;background:#20b866;color:white;padding:13px 20px;border-radius:30px;text-decoration:none;font-weight:bold}
-@media(max-width:700px){
- header{flex-direction:column;gap:12px}
- nav{display:flex;flex-wrap:wrap;justify-content:center}
- .services,.properties,.about{grid-template-columns:1fr}
- .hero{padding:75px 6%}
- section{padding:50px 6%}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,sans-serif;
+  color:var(--text);
+  background:var(--light);
+  line-height:1.6;
+}
+.container{width:92%;max-width:1150px;margin:auto}
+header{
+  background:var(--navy);
+  color:white;
+  position:sticky;top:0;z-index:100;
+  box-shadow:0 3px 15px #0002;
+}
+.nav{
+  min-height:75px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+}
+.logo{font-size:22px;font-weight:800;color:white}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:20px}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--gold)}
+.hero{
+  min-height:510px;
+  display:flex;align-items:center;
+  color:white;
+  background:linear-gradient(90deg,#10243af2,#10243a66),
+  url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+.hero-content{padding:80px 0;max-width:680px}
+.eyebrow{
+  color:var(--gold);font-weight:bold;
+  letter-spacing:2px;text-transform:uppercase;
+}
+.hero h1{font-size:clamp(38px,6vw,65px);line-height:1.12;margin:15px 0}
+.hero p{font-size:18px;color:#e3e9ef}
+.btn{
+  display:inline-block;
+  background:var(--gold);color:#10243a;
+  padding:12px 22px;border-radius:6px;
+  text-decoration:none;font-weight:bold;
+  border:none;cursor:pointer;
+}
+.btn:hover{opacity:.9}
+.btn-dark{background:var(--navy);color:white}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+section{padding:70px 0}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{font-size:32px;color:var(--navy)}
+.section-title p{color:#6b7785;margin-top:8px}
+.services{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+}
+.service{
+  background:white;padding:28px;border-radius:12px;
+  box-shadow:0 5px 22px #0000000c;
+}
+.service .icon{font-size:34px}
+.service h3{color:var(--navy);margin:10px 0}
+.search-area{background:white}
+.search-box{
+  background:var(--navy);padding:25px;border-radius:12px;
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:12px;
+}
+.search-box input,.search-box select{
+  width:100%;padding:13px;border-radius:6px;
+  border:1px solid #ddd;font-size:14px;
+}
+.search-box button{grid-column:span 4}
+.properties{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
+}
+.property{
+  background:white;border-radius:12px;overflow:hidden;
+  box-shadow:0 5px 22px #0000000c;
+}
+.property img{width:100%;height:210px;object-fit:cover;display:block}
+.property-content{padding:18px}
+.tag{
+  display:inline-block;background:#f5ecd9;color:#805f20;
+  padding:4px 11px;border-radius:30px;font-size:12px;
+  font-weight:bold;
+}
+.property h3{color:var(--navy);margin:9px 0 4px}
+.property p{color:#697687;font-size:14px;margin:5px 0}
+.price{font-size:18px;font-weight:bold;color:#9b7026;margin:10px 0}
+.property .btn{width:100%;text-align:center;margin-top:8px}
+.empty{
+  grid-column:1/-1;text-align:center;
+  background:white;padding:30px;border-radius:10px;
+}
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;gap:35px;
+}
+.about-grid img{width:100%;height:350px;object-fit:cover;border-radius:12px}
+.about-grid h2{color:var(--navy);font-size:32px;margin:10px 0}
+.about-grid p{color:#687587;margin-bottom:12px}
+.contact{background:var(--navy);color:white;text-align:center}
+.contact h2{font-size:32px;margin-bottom:12px}
+.contact p{margin:9px 0;color:#d9e1e9}
+.contact .btn{margin-top:15px}
+footer{background:#091827;color:white;text-align:center;padding:25px}
+.whatsapp{
+  position:fixed;bottom:18px;right:18px;
+  background:#20b866;color:white;padding:13px 19px;
+  border-radius:40px;text-decoration:none;font-weight:bold;
+  box-shadow:0 4px 15px #0003;z-index:200;
+}
+.small-note{font-size:12px;color:#7b8794;margin-top:18px}
+@media(max-width:800px){
+  .nav{flex-direction:column;padding:14px 0}
+  nav{flex-wrap:wrap;justify-content:center;gap:13px}
+  .services,.properties{grid-template-columns:1fr 1fr}
+  .search-box{grid-template-columns:1fr 1fr}
+  .search-box button{grid-column:span 2}
+}
+@media(max-width:550px){
+  .services,.properties,.about-grid{grid-template-columns:1fr}
+  .search-box{grid-template-columns:1fr}
+  .search-box button{grid-column:span 1}
+  section{padding:50px 0}
+  .hero{min-height:440px}
+  .about-grid img{height:240px}
 }
 </style>
 </head>
@@ -46,95 +152,241 @@ footer{background:#091827;color:white;text-align:center;padding:22px}
 <body>
 
 <header>
-<div class="logo">BANGHASH <span>PROPERTY</span></div>
-<nav>
-<a href="#home">Home</a>
-<a href="#services">Services</a>
-<a href="#properties">Properties</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
-</nav>
+<div class="container nav">
+  <div class="logo">BANGHASH <span>PROPERTY</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#properties">Properties</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
 </header>
 
+<main>
+
+<!-- HOME -->
 <section class="hero" id="home">
-<h1>Find Your Dream Property in Peshawar</h1>
-<p>Welcome to Banghash Property. We help you buy, sell and rent houses, plots and commercial properties.</p>
-<a class="btn" href="#properties">Explore Properties</a>
-<a class="btn" href="#contact">Contact Us</a>
+<div class="container hero-content">
+  <div class="eyebrow">Welcome to Banghash Property</div>
+  <h1>Find Your Dream Property in Peshawar</h1>
+  <p>Buy, sell and rent houses, plots and commercial properties with Banghash Property.</p>
+  <div class="actions">
+    <a class="btn" href="#properties">Explore Properties</a>
+    <a class="btn" href="#contact">Contact Us</a>
+  </div>
+</div>
 </section>
 
+<!-- SERVICES -->
 <section id="services">
-<div class="heading">
-<h2>Our Services</h2>
-<p>We make your property journey easier.</p>
-</div>
-<div class="services">
-<div class="card">
-<h3>🏡 Buy Property</h3>
-<p>Find houses, plots and commercial properties in Peshawar.</p>
-</div>
-<div class="card">
-<h3>🤝 Sell Property</h3>
-<p>Contact us to advertise and sell your property.</p>
-</div>
-<div class="card">
-<h3>🔑 Rent Property</h3>
-<p>Find suitable rental homes, shops and offices.</p>
-</div>
-</div>
-</section>
-
-<section class="properties-section" id="properties">
-<div class="heading">
-<h2>Our Properties</h2>
-<p>Contact us for current availability and prices.</p>
-</div>
-<div class="properties">
-<div class="card">
-<img src="https://images.unsplash.com/photo-160059237155?auto=format&fit=crop&w=800&q=80" alt="House">
-<h3>Family House</h3>
-<p>📍 Peshawar, Pakistan</p>
-<p>Price: Contact for details</p>
-</div>
-<div class="card">
-<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Modern house">
-<h3>Residential Property</h3>
-<p>📍 Peshawar, Pakistan</p>
-<p>Rent: Contact for details</p>
-</div>
-<div class="card">
-<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80" alt="Interior">
-<h3>Commercial Property</h3>
-<p>📍 Peshawar, Pakistan</p>
-<p>Price: Contact for details</p>
-</div>
+<div class="container">
+  <div class="section-title">
+    <h2>Our Services</h2>
+    <p>All your property needs in one place.</p>
+  </div>
+  <div class="services">
+    <div class="service">
+      <div class="icon">🏡</div>
+      <h3>Buy Property</h3>
+      <p>Find houses, plots and commercial properties in Peshawar.</p>
+    </div>
+    <div class="service">
+      <div class="icon">🤝</div>
+      <h3>Sell Property</h3>
+      <p>Contact us to discuss selling your property.</p>
+    </div>
+    <div class="service">
+      <div class="icon">🔑</div>
+      <h3>Rent Property</h3>
+      <p>Explore rental homes, shops and offices.</p>
+    </div>
+  </div>
 </div>
 </section>
 
+<!-- SEARCH -->
+<section class="search-area">
+<div class="container">
+  <div class="section-title">
+    <h2>Find Your Property</h2>
+    <p>Search our sample property listings.</p>
+  </div>
+  <div class="search-box">
+    <select id="type">
+      <option value="">All Categories</option>
+      <option value="Sale">For Sale</option>
+      <option value="Rent">For Rent</option>
+    </select>
+    <select id="kind">
+      <option value="">All Property Types</option>
+      <option value="House">House</option>
+      <option value="Plot">Plot</option>
+      <option value="Commercial">Commercial</option>
+    </select>
+    <input id="location" type="text" placeholder="Enter area or location">
+    <input id="maxPrice" type="number" placeholder="Maximum price (PKR)">
+    <button class="btn" onclick="searchProperties()">Search Properties</button>
+  </div>
+</div>
+</section>
+
+<!-- PROPERTY LISTINGS -->
+<section id="properties">
+<div class="container">
+  <div class="section-title">
+    <h2>Our Property Listings</h2>
+    <p>Contact us for current property availability and details.</p>
+  </div>
+
+  <div class="properties" id="propertyList"></div>
+
+  <p class="small-note">
+    Note: The displayed properties are sample demonstrations, not confirmed listings.
+    Replace the sample data with actual available properties before publishing.
+  </p>
+</div>
+</section>
+
+<!-- ABOUT -->
 <section id="about">
-<div class="about">
-<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Beautiful home">
-<div>
-<h2>About Banghash Property</h2>
-<p>Banghash Property provides property buying, selling and rental services in Peshawar, Pakistan.</p>
-<p>Our goal is to help customers find the right property with clear communication.</p>
-</div>
+<div class="container about-grid">
+  <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Beautiful home interior">
+  <div>
+    <div class="eyebrow">About Us</div>
+    <h2>About Banghash Property</h2>
+    <p>Banghash Property provides property buying, selling and rental services in Peshawar, Pakistan.</p>
+    <p>Our goal is to help customers explore property options and communicate clearly throughout their property journey.</p>
+    <p><strong>Our location:</strong> Board Bazar, Nasir Bagh Road, Street No. 7, near Khattak Market, Peshawar.</p>
+    <a class="btn btn-dark" href="#contact">Contact Us</a>
+  </div>
 </div>
 </section>
 
+<!-- CONTACT -->
 <section class="contact" id="contact">
-<h2>Contact Banghash Property</h2>
-<p>📍 Board Bazar, Nasir Bagh Road, Street No. 7, near Khattak Market, Peshawar.</p>
-<p>📞 WhatsApp: +92 301 1618558</p>
-<a class="btn" href="https://wa.me/923011618558?text=Assalam-o-Alaikum%2C%20I%20need%20property%20information." target="_blank">Chat on WhatsApp</a>
+<div class="container">
+  <div class="eyebrow">Get In Touch</div>
+  <h2>Contact Banghash Property</h2>
+  <p>📍 Board Bazar, Nasir Bagh Road, Street No. 7, near Khattak Market, Peshawar, Pakistan.</p>
+  <p>📱 WhatsApp: +92 301 1618558</p>
+  <p>For buying, selling and rental enquiries, message us.</p>
+  <a class="btn" href="https://wa.me/923011618558?text=Assalam-o-Alaikum%2C%20I%20want%20property%20information." target="_blank" rel="noopener">Chat on WhatsApp</a>
+</div>
 </section>
+
+</main>
 
 <footer>
-<p>© 2026 Banghash Property. All Rights Reserved.</p>
+<p>© <span id="year"></span> Banghash Property. All Rights Reserved.</p>
 <p>Peshawar, Pakistan | Buy • Sell • Rent</p>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/923011618558" target="_blank">WhatsApp</a>
+<a class="whatsapp" href="https://wa.me/923011618558" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* SAMPLE PROPERTY DATA
+   Replace these entries with your real property details.
+   Price must be a number in Pakistani Rupees.
+*/
+const properties = [
+  {
+    title:"Sample Family House",
+    type:"Sale",
+    kind:"House",
+    location:"Peshawar",
+    price:15000000,
+    priceText:"PKR 1.5 Crore (Sample)",
+    image:"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    description:"Sample house listing. Contact us for details."
+  },
+  {
+    title:"Sample Rental House",
+    type:"Rent",
+    kind:"House",
+    location:"Peshawar",
+    price:50000,
+    priceText:"PKR 50,000 / month (Sample)",
+    image:"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
+    description:"Sample rental listing. Contact us for details."
+  },
+  {
+    title:"Sample Commercial Property",
+    type:"Sale",
+    kind:"Commercial",
+    location:"Peshawar",
+    price:20000000,
+    priceText:"PKR 2 Crore (Sample)",
+    image:"https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80",
+    description:"Sample commercial listing. Contact us for details."
+  },
+  {
+    title:"Sample Residential Plot",
+    type:"Sale",
+    kind:"Plot",
+    location:"Peshawar",
+    price:6000000,
+    priceText:"PKR 60 Lakh (Sample)",
+    image:"https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
+    description:"Sample plot listing. Contact us for details."
+  }
+];
+
+function showProperties(items) {
+  const list = document.getElementById("propertyList");
+  list.innerHTML = "";
+
+  if(items.length === 0) {
+    list.innerHTML = '<div class="empty">No matching properties found. Please contact us on WhatsApp.</div>';
+    return;
+  }
+
+  items.forEach(property => {
+    const message = encodeURIComponent(
+      "Assalam-o-Alaikum, I am interested in: " +
+      property.title + " - " + property.location
+    );
+
+    list.innerHTML += `
+      <article class="property">
+        <img src="${property.image}" alt="${property.title}">
+        <div class="property-content">
+          <span class="tag">For ${property.type}</span>
+          <h3>${property.title}</h3>
+          <p>📍 ${property.location}</p>
+          <p>${property.kind}</p>
+          <p>${property.description}</p>
+          <div class="price">${property.priceText}</div>
+          <a class="btn" href="https://wa.me/923011618558?text=${message}" target="_blank" rel="noopener">
+            Ask on WhatsApp
+          </a>
+        </div>
+      </article>
+    `;
+  });
+}
+
+function searchProperties() {
+  const type = document.getElementById("type").value;
+  const kind = document.getElementById("kind").value;
+  const location = document.getElementById("location").value.toLowerCase().trim();
+  const maxPrice = Number(document.getElementById("maxPrice").value);
+
+  const filtered = properties.filter(p => {
+    return (!type || p.type === type) &&
+           (!kind || p.kind === kind) &&
+           (!location || p.location.toLowerCase().includes(location)) &&
+           (!maxPrice || p.price <= maxPrice);
+  });
+
+  showProperties(filtered);
+}
+
+showProperties(properties);
+</script>
 
 </body>
 </html>
