@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Banghash Property | Peshawar</title>
+<meta name="description" content="Banghash Property - Buy, Sell and Rent properties in Peshawar, Pakistan.">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f7f5f0;color:#172536;line-height:1.6}
+header{background:#10243a;color:white;padding:20px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:23px;font-weight:bold}
+.logo span{color:#d5a84f}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{padding:100px 7%;color:white;background:linear-gradient(90deg,#10243aee,#10243a70),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1500&q=80') center/cover}
+.hero h1{font-size:clamp(35px,6vw,60px);max-width:650px;line-height:1.15}
+.hero p{font-size:18px;margin:20px 0;max-width:550px}
+.btn{display:inline-block;background:#d5a84f;color:#10243a;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:bold;margin:5px}
+section{padding:65px 6%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:32px;color:#10243a}
+.services,.properties{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;padding:22px;border-radius:12px;box-shadow:0 5px 20px #0000000c}
+.card h3{color:#10243a;margin:12px 0}
+.card img{width:100%;height:190px;object-fit:cover;border-radius:8px}
+.properties-section{background:white}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.about img{width:100%;border-radius:12px}
+.contact{background:#10243a;color:white;text-align:center}
+.contact h2{color:white}
+.contact p{margin:12px}
+footer{background:#091827;color:white;text-align:center;padding:22px}
+.whatsapp{position:fixed;bottom:18px;right:18px;background:#20b866;color:white;padding:13px 20px;border-radius:30px;text-decoration:none;font-weight:bold}
+@media(max-width:700px){
+ header{flex-direction:column;gap:12px}
+ nav{display:flex;flex-wrap:wrap;justify-content:center}
+ .services,.properties,.about{grid-template-columns:1fr}
+ .hero{padding:75px 6%}
+ section{padding:50px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">BANGHASH <span>PROPERTY</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#properties">Properties</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>Find Your Dream Property in Peshawar</h1>
+<p>Welcome to Banghash Property. We help you buy, sell and rent houses, plots and commercial properties.</p>
+<a class="btn" href="#properties">Explore Properties</a>
+<a class="btn" href="#contact">Contact Us</a>
+</section>
+
+<section id="services">
+<div class="heading">
+<h2>Our Services</h2>
+<p>We make your property journey easier.</p>
+</div>
+<div class="services">
+<div class="card">
+<h3>🏡 Buy Property</h3>
+<p>Find houses, plots and commercial properties in Peshawar.</p>
+</div>
+<div class="card">
+<h3>🤝 Sell Property</h3>
+<p>Contact us to advertise and sell your property.</p>
+</div>
+<div class="card">
+<h3>🔑 Rent Property</h3>
+<p>Find suitable rental homes, shops and offices.</p>
+</div>
+</div>
+</section>
+
+<section class="properties-section" id="properties">
+<div class="heading">
+<h2>Our Properties</h2>
+<p>Contact us for current availability and prices.</p>
+</div>
+<div class="properties">
+<div class="card">
+<img src="https://images.unsplash.com/photo-160059237155?auto=format&fit=crop&w=800&q=80" alt="House">
+<h3>Family House</h3>
+<p>📍 Peshawar, Pakistan</p>
+<p>Price: Contact for details</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Modern house">
+<h3>Residential Property</h3>
+<p>📍 Peshawar, Pakistan</p>
+<p>Rent: Contact for details</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80" alt="Interior">
+<h3>Commercial Property</h3>
+<p>📍 Peshawar, Pakistan</p>
+<p>Price: Contact for details</p>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="about">
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Beautiful home">
+<div>
+<h2>About Banghash Property</h2>
+<p>Banghash Property provides property buying, selling and rental services in Peshawar, Pakistan.</p>
+<p>Our goal is to help customers find the right property with clear communication.</p>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Banghash Property</h2>
+<p>📍 Board Bazar, Nasir Bagh Road, Street No. 7, near Khattak Market, Peshawar.</p>
+<p>📞 WhatsApp: +92 301 1618558</p>
+<a class="btn" href="https://wa.me/923011618558?text=Assalam-o-Alaikum%2C%20I%20need%20property%20information." target="_blank">Chat on WhatsApp</a>
+</section>
+
+<footer>
+<p>© 2026 Banghash Property. All Rights Reserved.</p>
+<p>Peshawar, Pakistan | Buy • Sell • Rent</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/923011618558" target="_blank">WhatsApp</a>
+
+</body>
+</html>
